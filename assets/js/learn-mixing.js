@@ -213,12 +213,12 @@
 
   // the square is as tall as the longest step text (+15%), so box and text look balanced;
   // it is measured once and then stays the same for the whole lesson
-  var stage = root.querySelector(".lm-stage"), grid = root.querySelector(".lm-grid");
+  var stageBox = root.querySelector(".lm-stage"), grid = root.querySelector(".lm-grid");
   var STACK = 900;                               // below this width (phones, tablets in portrait) the square sits above the text
   function fitToText() {
     var gw = grid.clientWidth, vh = window.innerHeight;
     if (window.innerWidth <= STACK) {              // stacked: as wide as fits, but never taller than 60% of the screen
-      stage.style.width = Math.round(Math.max(240, Math.min(gw, 520, vh * 0.6))) + "px";
+      stageBox.style.width = Math.round(Math.max(240, Math.min(gw, 520, vh * 0.6))) + "px";
       return;
     }
     var tw = Math.min(540, gw * 0.52), tallest = 0;   // measure the text at a fixed reading width (no feedback loop)
@@ -231,7 +231,7 @@
       notes.forEach(function (x, q) { x.hidden = nh[q]; });
     });
     var size = Math.min(tallest * 1.15, gw - tw - 48, vh * 0.62, 560);   // capped by the space beside the text and the screen height
-    stage.style.width = Math.round(Math.max(280, size)) + "px";
+    stageBox.style.width = Math.round(Math.max(280, size)) + "px";
   }
   function resize() {
     fitToText();

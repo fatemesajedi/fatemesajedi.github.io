@@ -83,6 +83,7 @@ content:
         options:
           values: [Talk, Poster, Invited talk, Workshop, Summer school, Attendee, Organizer]
       - { name: contribution, label: Talk / poster title, type: string }
+      - { name: description, label: Google description (optional), type: text, description: "One sentence shown under the link in Google results" }
       - { name: website, label: Conference website, type: string }
       - { name: cover, label: Cover photos, type: image, options: { media: images, multiple: true }, description: "The first one is shown on the card; all of them as a slideshow on the event page Max 3 MB per photo. Shrink big phone photos first at fatemesajedi.github.io/tools/photo-shrinker/" }
       - { name: gallery, label: "Gallery: photos & GIFs", type: image, options: { media: images, multiple: true }, description: "Max 3 MB per photo. Shrink big phone photos first at fatemesajedi.github.io/tools/photo-shrinker/" }
@@ -132,6 +133,7 @@ content:
     fields:
       - { name: title, label: Project title, type: string, required: true }
       - { name: summary, label: Short summary, type: text, description: "1–2 sentences for the Research page" }
+      - { name: description, label: Google description (optional), type: text, description: "One sentence shown under the link in Google results" }
       - { name: order, label: Order on page, type: number, description: "1 = first" }
       - { name: image, label: Main images (GIFs work too!), type: image, options: { media: images, multiple: true }, description: "The first one is shown on the Research page; all of them as a slideshow on the project page Max 3 MB per photo. Shrink big phone photos first at fatemesajedi.github.io/tools/photo-shrinker/" }
       - { name: video, label: Main video, type: string, description: "Paste a YouTube/Vimeo link, or the path of an uploaded video (e.g. /assets/media/flow.mp4). Shown instead of the main image." }

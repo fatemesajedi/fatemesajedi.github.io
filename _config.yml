@@ -1,9 +1,14 @@
 # Site settings. Most personal info lives in _data/profile.yml (editable from the control panel).
 title: Fateme Sajedi
-description: PhD student at EFMLab researching mixing and mixing-driven reactions in porous media.
+tagline: Mixing in porous media, University of Lausanne   # shown after the name in Google results
+description: Fateme Sajedi is a PhD student at the University of Lausanne (EFMLab) researching mixing and mixing-driven reactions in porous media.
 url: "https://fatemesajedi.github.io"
 baseurl: ""
 lang: en
+
+# Google Search Console ownership code (keep it, or Google un-verifies the site)
+webmaster_verifications:
+  google: Gu7sPA_1kys3emcU4KmGmivS31Zdgo_oZkTMjYtbFxw
 
 markdown: kramdown
 permalink: pretty
@@ -27,8 +32,11 @@ collections:
 defaults:
   - scope: { path: "" }
     values: { layout: page }
+  # picture shown when a page is shared (projects get theirs in _layouts/default.html)
+  - scope: { path: "", type: pages }
+    values: { image: /assets/images/share-preview.jpg }
   - scope: { path: "", type: conferences }
-    values: { layout: conference }
+    values: { layout: conference, image: /assets/images/share-preview.jpg }
   - scope: { path: "", type: projects }
     values: { layout: project }
 
