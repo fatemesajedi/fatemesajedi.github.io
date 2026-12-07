@@ -479,7 +479,17 @@
     t0 = performance.now();
   }
 
+  function fitCaption() {                        // reserve room for the longest note, so the page does not jump between scenes
+    if (!caption) return;
+    var now = caption.textContent, tallest = 0;
+    caption.style.minHeight = "";
+    tabs.forEach(function (tb) { caption.textContent = tb.getAttribute("data-caption"); tallest = Math.max(tallest, caption.offsetHeight); });
+    caption.textContent = now;
+    caption.style.minHeight = tallest + "px";
+  }
+
   function resize() {
+    fitCaption();
     W = canvas.clientWidth; H = canvas.clientHeight;
     var dpr = window.devicePixelRatio || 1;
     canvas.width = W * dpr; canvas.height = H * dpr;
@@ -514,6 +524,7 @@
     rt = setTimeout(function () { var oldW = W; resize(); if (Math.abs(W - oldW) > 40) setup(scene); draw(); }, 250);
   });
 
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitCaption);
   resize(); setup(0);
   if (reduceMotion) { for (var s = 0; s < 300; s++) step(); }   // still picture of the mixing front
   draw();

@@ -214,7 +214,7 @@ main.container { padding-top: 2.5rem; padding-bottom: 4rem; min-height: 70vh; }
   background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow);
   cursor: crosshair; touch-action: pan-y;
 }
-.banner-caption { font-size: .82rem; color: var(--muted); margin: .5rem .2rem 0; display: flex; align-items: center; flex-wrap: wrap; gap: .3rem 1rem; }
+.banner-caption { font-size: .82rem; color: var(--muted); margin: .5rem .2rem 0; display: flex; align-items: flex-start; align-content: flex-start; flex-wrap: wrap; gap: .3rem 1rem; }
 .key { display: inline-flex; align-items: center; gap: .35rem; white-space: nowrap; }
 .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
 .dot.a { background: var(--species-a); }

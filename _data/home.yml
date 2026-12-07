@@ -1,19 +1,25 @@
 banner:
   mixing:
     title: Mixing
-    caption: A solute flows into a porous rock from the left. Squeezing between the
-      grains, the front breaks into fingers, and stretching those fingers is
-      what makes it mix.
+    caption: >-
+      A solute front (bright) enters a porous medium from the left. As it
+      travels further and flows around the grains, the front is stretched into
+      thin fingers, and diffusion then dissipates it into the surrounding fluid.
   reaction:
     title: Reaction in DEPs
-    caption: The main flow (red) sweeps past dead-end pores (DEPs), where the fluid
-      only slowly swirls in tiny eddies (cyan). Where the two meet they react,
-      so the dead-end pores glow as reaction hotspots.
+    caption: >-
+      A reaction A + B → C: fluid A (red) enters a medium saturated with fluid B
+      (cyan), which stays trapped in the dead-end pores (DEPs). The two react
+      where they meet, and the bright zones are hotspots of mixing and reaction.
   dissolution:
     title: Rock dissolution
-    caption: An acidic fluid slowly eats away the rock as it flows. The grains
-      shrink bit by bit, and those near the inlet, exposed the longest, shrink
-      the most.
+    caption: >-
+      An acidic fluid (blue) slowly dissolves the rock grains (grey), with
+      orange marking where they are dissolving. Grains near the inlet shrink the
+      most, because they meet the acid first. When and where dissolution happens
+      depends on the Damköhler number (how fast the reaction is compared with
+      transport). In my research, I will study this and the effect of the porous
+      medium's heterogeneity.
 research_30s:
   heading: My research in 30 seconds
   text: >
