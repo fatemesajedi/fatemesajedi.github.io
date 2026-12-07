@@ -2,7 +2,7 @@ name: Fateme Sajedi
 role: PhD Student
 lab: Environmental Fluid Mechanics Laboratory (EFMLab)
 institution: "University of Lausanne (UNIL) - Switzerland "
-photo: /assets/images/profile-portrait.jpg
+photo: /assets/images/20260111_153953.jpg
 bio: >
   Hello, I am Fateme! I'm a mechanical engineer specialized in fluid mechanics,
   and I'm currently doing my PhD in [Prof. Pietro de Anna's group
@@ -25,7 +25,8 @@ fun_facts:
     photo:
       - /assets/images/2026-10-02-201238.jpg
       - /assets/images/2026-10-02-210704.jpg
-  - text: Movies & series. A binge-watcher (not proud of it 😅)and Art (proud of it
+  - text: >-
+      Movies & series. A binge-watcher (not proud of it 😅)and Art (proud of it
       😎)
     photo:
       - /assets/images/2026-10-02-201251.jpg
@@ -34,9 +35,9 @@ fun_facts:
     photo:
       - /assets/images/2026-10-02-201245.jpg
       - /assets/images/img7503.jpeg
-say_hi: Interested in fluid dynamics, porous media, or just want to say hi? Feel
-  free to reach out! I’m always happy to chat, exchange ideas, and meet new
-  people.
+say_hi: >-
+  Interested in fluid dynamics, porous media, or just want to say hi? Feel free
+  to reach out! I’m always happy to chat, exchange ideas, and meet new people.
 email: fateme.sajedi@unil.ch
 highlight_name: Sajedi
 links:
