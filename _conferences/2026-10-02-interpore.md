@@ -1,7 +1,7 @@
 ---
 title: Interpore
-date: 2026-05-18
-end_date: 2026-05-23
+date: 2026-05-19
+end_date: 2026-05-22
 location: Nantes, France
 role: Poster
 contribution: "Mixing in confined and heterogeneous porous media"

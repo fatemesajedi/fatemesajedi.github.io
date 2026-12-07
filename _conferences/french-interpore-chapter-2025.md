@@ -1,7 +1,7 @@
 ---
 title: French Chapter of Interpore
-date: 2025-11-27
-end_date: 2025-11-30
+date: 2025-11-04
+end_date: 2025-11-06
 location: Orléans, France
 role: Poster
 contribution: "Mixing in confined and heterogeneous porous media"
